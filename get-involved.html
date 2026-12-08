@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="form-action 'none'; base-uri 'none'">
+    <meta name="theme-color" content="#173f36">
+    <meta name="description" content="Try a sample interest form with invented details only.">
+    <title>Get involved | Puentes de Aprendizaje</title>
+    <link rel="icon" href="assets/favicon.jpg" type="image/jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Lora:ital,wght@0,500;0,600;1,500&amp;family=Manrope:wght@500;600;700;800&amp;display=swap">
+    <link rel="stylesheet" href="assets/site.css">
+    <script src="assets/site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="mast">
+      <div class="shell mast-row">
+        <a class="brand" href="index.html" lang="es">
+          <img src="assets/favicon.jpg" width="38" height="38" alt="">
+          <span>
+            Puentes de
+            <br>
+            Aprendizaje
+          </span>
+        </a>
+        <button type="button" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav" hidden>
+          <span class="menu-icon" aria-hidden="true">☰</span>
+          <span class="menu-label">Menu</span>
+        </button>
+        <nav id="primary-nav" aria-label="Main">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="impact.html">Our approach</a></li>
+            <li><a href="stories.html">Stories</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a class="nav-action" href="get-involved.html" aria-current="page">Get involved</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <div class="page-head">
+        <div class="shell">
+          <p class="kicker">
+            <span>06 / 07</span>
+            Get involved
+          </p>
+          <h1>Which activity would you choose?</h1>
+          <p class="lead">
+            Try this interest form with made-up details only. It shows how visitors could choose an
+            activity. It does not sign you up, send a message or save a record.
+          </p>
+        </div>
+      </div>
+      <section class="block shell split form-layout">
+        <div>
+          <figure class="plate">
+            <img
+              src="assets/get-involved.jpg"
+              width="720"
+              height="480"
+              alt="Three cards fan across the table, showing an open book, a hand offering a heart and a pair of conversation bubbles.">
+            <figcaption>
+              <span class="fig-no">PL. 07</span>
+              Choose an activity to explore
+            </figcaption>
+          </figure>
+          <p class="demo-note">
+            <strong>For the demo:</strong>
+            try Alex Rivera and alex@example.org. The three other detail fields and all four interests are
+            optional.
+          </p>
+        </div>
+        <div>
+          <p class="kicker">Classroom demo</p>
+          <h2>Sample interest form</h2>
+          <form id="interest-form" method="dialog" autocomplete="off">
+            <noscript>
+              <p class="note">
+                This local demo needs JavaScript. The fields stay disabled; no response can be sent.
+              </p>
+            </noscript>
+            <fieldset disabled>
+              <legend>1. About the sample visitor</legend>
+              <div class="field-grid">
+                <div>
+                  <label for="first-name">
+                    First name
+                    <small>(required)</small>
+                  </label>
+                  <input id="first-name" type="text" required>
+                </div>
+                <div>
+                  <label for="last-name">
+                    Last name
+                    <small>(required)</small>
+                  </label>
+                  <input id="last-name" type="text" required>
+                </div>
+                <div>
+                  <label for="email">
+                    Email
+                    <small>(required)</small>
+                  </label>
+                  <input id="email" type="email" required>
+                </div>
+                <div>
+                  <label for="phone">
+                    Phone
+                    <small>(optional)</small>
+                  </label>
+                  <input id="phone" type="tel">
+                </div>
+                <div>
+                  <label for="city">
+                    City
+                    <small>(optional)</small>
+                  </label>
+                  <input id="city" type="text">
+                </div>
+                <div>
+                  <label for="country">
+                    Country
+                    <small>(optional)</small>
+                  </label>
+                  <input id="country" type="text">
+                </div>
+              </div>
+            </fieldset>
+            <fieldset disabled>
+              <legend>2. Areas of interest</legend>
+              <p>Choose as many as you like.</p>
+              <div class="choices">
+                <label class="choice">
+                  <input type="checkbox" id="mentoring">
+                  Mentoring or study groups
+                </label>
+                <label class="choice">
+                  <input type="checkbox" id="reading">
+                  Books and reading
+                </label>
+                <label class="choice">
+                  <input type="checkbox" id="technology">
+                  Digital learning
+                </label>
+                <label class="choice">
+                  <input type="checkbox" id="events">
+                  Community events
+                </label>
+              </div>
+            </fieldset>
+            <button class="button" type="submit" disabled>Finish the demo</button>
+            <p id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="site-foot">
+      <div class="shell foot-grid">
+        <div>
+          <a class="brand" href="index.html" lang="es">
+            <img src="assets/favicon.jpg" width="38" height="38" alt="">
+            <span>
+              Puentes de
+              <br>
+              Aprendizaje
+            </span>
+          </a>
+          <p>
+            A fictional learning project in Lima, Peru.
+            <br>
+            No services or enrollment are offered.
+          </p>
+        </div>
+        <div>
+          <p class="label">Explore</p>
+          <ul>
+            <li><a href="about.html">About the project</a></li>
+            <li><a href="contact.html">Discuss it in class</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="label">Social links · demo only</p>
+          <ul class="social">
+            <li><a href="https://www.instagram.com/">Instagram</a></li>
+            <li><a href="https://www.youtube.com/">YouTube</a></li>
+            <li><a href="https://www.linkedin.com/">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
